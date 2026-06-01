@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aulas JavaScript - Índice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f0f1a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #f0db4f;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: #888;
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #f0db4f;
+            border-left: 4px solid #f0db4f;
+            padding-left: 12px;
+            margin-bottom: 20px;
+        }
+
+        .list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            background-color: #1a1a2e;
+            border: 1px solid #2a2a3e;
+            border-radius: 8px;
+            padding: 14px 20px;
+            text-decoration: none;
+            color: #e0e0e0;
+            transition: border-color 0.2s, background-color 0.2s;
+        }
+
+        .item:hover {
+            background-color: #1f1f38;
+            border-color: #f0db4f;
+        }
+
+        .item .num {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #f0db4f;
+            background-color: #1a1000;
+            border: 1px solid #f0db4f33;
+            border-radius: 4px;
+            padding: 2px 8px;
+            min-width: 36px;
+            text-align: center;
+            margin-right: 16px;
+        }
+
+        .item .name {
+            font-size: 0.95rem;
+            flex: 1;
+        }
+
+        .item .arrow {
+            color: #444;
+            font-size: 0.85rem;
+            margin-left: 10px;
+        }
+
+        .item:hover .arrow {
+            color: #f0db4f;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>JavaScript</h1>
+        <p>Índice de aulas, exercícios e projetos</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Aulas</h2>
+            <div class="list">
+                <a class="item" href="01-sintaxe-geral.html">
+                    <span class="num">01</span>
+                    <span class="name">Sintaxe Geral</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="02-exemplo-script-externo.html">
+                    <span class="num">02</span>
+                    <span class="name">Exemplo Script Externo</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="03-array.html">
+                    <span class="num">03</span>
+                    <span class="name">Arrays</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="04-objetos.html">
+                    <span class="num">04</span>
+                    <span class="name">Objetos</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="05-condicionais.html">
+                    <span class="num">05</span>
+                    <span class="name">Condicionais</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="06-loops.html">
+                    <span class="num">06</span>
+                    <span class="name">Loops</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="07-funcoes.html">
+                    <span class="num">07</span>
+                    <span class="name">Funções</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="08-introducao-dom-eventos.html">
+                    <span class="num">08</span>
+                    <span class="name">Introdução ao DOM e Eventos</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="09-busca-por-cep.html">
+                    <span class="num">09</span>
+                    <span class="name">Busca por CEP (API)</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="10-slider/index.html">
+                    <span class="num">10</span>
+                    <span class="name">Slider de Imagens</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Exercícios</h2>
+            <div class="list">
+                <a class="item" href="exercicios/exercicio01.html">
+                    <span class="num">01</span>
+                    <span class="name">Exercício 01</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio02.html">
+                    <span class="num">02</span>
+                    <span class="name">Exercício 02</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio03.html">
+                    <span class="num">03</span>
+                    <span class="name">Exercício 03</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio04.html">
+                    <span class="num">04</span>
+                    <span class="name">Exercício 04</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio05.html">
+                    <span class="num">05</span>
+                    <span class="name">Exercício 05</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio06.html">
+                    <span class="num">06</span>
+                    <span class="name">Exercício 06</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicios/exercicio07-dom-eventos.html">
+                    <span class="num">07</span>
+                    <span class="name">Exercício 07 — DOM e Eventos</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="exercicio08/index.html">
+                    <span class="num">08</span>
+                    <span class="name">Exercício 08</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projetos</h2>
+            <div class="list">
+                <a class="item" href="portfolioLeo.html">
+                    <span class="num">P1</span>
+                    <span class="name">Portfólio Leo</span>
+                    <span class="arrow">→</span>
+                </a>
+                <a class="item" href="portfolio2Leo.html">
+                    <span class="num">P2</span>
+                    <span class="name">Portfólio Leo — v2</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
